@@ -95,7 +95,7 @@ La UT10 és la FEMPO.
 | UT | Títol | h | Eines | Criteris d'avaluació | Estat |
 |---|---|---|---|---|---|
 | 5 | Introducció a xarxes neuronals supervisades: del perceptró al perceptró multicapa amb retropropagació | 28 | scikit-learn | 3.a, 3.f | carpeta `UT05-...`: NB 1.1 (XOR, pingüins, llunes; 5 pauses «Ara tu» + 2 finals), NB 1.2 (MNIST; 4 pauses «Ara tu» + 4 finals), diapositives (47, amb glossari de 32 conceptes al final) i tres animacions del bucle d'entrenament (`animacio_xor_backprop.html`; `animacio_pinguins_backprop.html`: Chinstrap o no; `animacio_pinguins_especies.html`: les tres espècies amb softmax, tres mesures fixes d'entrada i un gràfic 3D giratori amb les regions de decisió i els plans de les neurones ocultes, que són configurables), adaptats a scikit-learn. Exercicis de consolidació a `consolidacio_xarxa_electrica/` (Electrical Grid Stability i Fashion-MNIST; 8 exercicis i 5 extra, unes 4 h 30); el generador dels tres notebooks és al repositori privat |
-| 6 | Xarxes neuronals convolucionals i introducció a la visió per computador | 24 | PyTorch, torchvision, Ultralytics | 3.a | carpeta `UT06-...`: NB 6.1–6.6 (La lupa, El laboratori, Crash test, A espatlles de gegants, Més enllà de classificar i el projecte; 29 missions «Ara tu», una missió extra amb CLIP al NB 6.5 i 9 finals), diapositives (40: 37 + glossari de 25 conceptes en 3; la sessió 1 obre amb el bloc «Què és una CNN», diapositives 5–13, amb filtres i mapes reals d'una CNN entrenada, generats amb `tools/slide_figures.py` del repositori privat) i animació `animacio_lupa_cnn.html`. Solucionaris al repositori privat. Pendent: revisió del docent i prova a Colab |
+| 6 | Xarxes neuronals convolucionals i introducció a la visió per computador | 24 | PyTorch, torchvision, Ultralytics | 3.a | carpeta `UT06-...`: NB 6.1–6.6 (La lupa, El laboratori, Crash test, A espatlles de gegants, Més enllà de classificar i el projecte; 24 missions «Ara tu», dues d'extra, EuroSAT al NB 6.4 i CLIP al NB 6.5, i 7 finals), diapositives (40: 37 + glossari de 25 conceptes en 3; la sessió 1 obre amb el bloc «Què és una CNN», diapositives 5–13, amb filtres i mapes reals d'una CNN entrenada, generats amb `tools/slide_figures.py` del repositori privat) i animació `animacio_lupa_cnn.html`. Solucionaris al repositori privat. Pendent: revisió del docent i prova a Colab |
 | 7 | Xarxes neuronals no supervisades: k-means, SOM i xarxes de Hopfield | 24 | scikit-learn, MiniSom, classe Hopfield | 3.b–3.e | pendent |
 | 8 | Llibreries de tercers, accés a dades, anàlisi amb NumPy, pandas, Matplotlib i Seaborn, KDD i **inferència amb el model entrenat** | 24 | pandas, requests, joblib, pytest | 4.a–4.f, 2.h–2.k | pendent |
 | 9 | Documentació professional del codi, dels components i de les proves | 20 | docstrings, pdoc/Sphinx | 5.a–5.e | pendent |
@@ -110,11 +110,16 @@ Vuit sessions per missions: blocs de 10 minuts d'explicació com a màxim i la r
 treball guiat. L'alumnat **no programa les xarxes**: les entén, les fa servir i les
 mesura. El BOE parla de programar-les, però es manté el criteri d'aquest mòdul.
 
+El 2026-12-15 es van retallar els NB 6.3–6.5, que anaven massa plens. Es van treure les missions que repetien una
+idea ja treballada amb unes altres dades (el crash test de YOLO, l'MNIST a la paret, la fitxa del NB 6.3, que ja es
+fa al projecte) i les taules mecàniques (la força de l'atac, la corba d'imatges del NB 6.4, que ara es dona feta).
+EuroSAT va passar a missió extra. La transferència d'estil es manté perquè és la que més diverteix.
+
 Tres excepcions a les convencions, només per a aquesta unitat:
 
 | Convenció | Canvi a la UT6 | Motiu |
 |---|---|---|
-| Unes 3 pauses «Ara tu» per notebook | 5–6 missions per notebook (7 al NB 6.1) | L'aprenentatge recau en els exercicis |
+| Unes 3 pauses «Ara tu» per notebook | 6–7 missions als NB 6.1 i 6.2; 3–4 i una d'extra als NB 6.3–6.5 | L'aprenentatge recau en els exercicis |
 | Càrrega alta de markdown | Cada cel·la de codi manté l'explicació, però curta | Explicacions breus |
 | Res de `files.upload()` | Permès només per a fotos pròpies: NB 6.4 i 6.5 (opcional) i projecte | El projecte necessita dades pròpies |
 
@@ -130,10 +135,10 @@ Tres excepcions a les convencions, només per a aquesta unitat:
   de l'animació (amb `--moved`, la mateixa entrenada 5 epochs amb dígits desplaçats fins a 4 píxels: l'animació
   porta les dues, per comparar-les quan es mou el dibuix), que porta els pesos incrustats i no s'hi entrena res, a diferència de les
   altres `animacio_*`. És l'únic lloc de la unitat, amb les diapositives, amb filtres triats a mà.
-- **YOLO11n** (Ultralytics, AGPL-3.0) al NB 6.5: ja entrenat a les missions 1–3, i reentrenat amb *African
-  Wildlife* (d'Ultralytics) a la missió 4 si hi ha GPU. Sense GPU es carrega `models/fauna_yolo11n.pt`,
+- **YOLO11n** (Ultralytics, AGPL-3.0) al NB 6.5: ja entrenat a les missions 1 i 2, i reentrenat amb *African
+  Wildlife* (d'Ultralytics) a la missió 3 si hi ha GPU. Sense GPU es carrega `models/fauna_yolo11n.pt`,
   entrenat 10 epochs (mAP50 0,93), perquè a la CPU no aprèn res que valgui en uns minuts.
-- **Transferència d'estil** (VGG19, Gatys 2015) a la missió 5 del NB 6.5, amb els quadres de domini públic
+- **Transferència d'estil** (VGG19, Gatys 2015) a la missió 4 del NB 6.5, amb els quadres de domini públic
   d'`estils/`. Sense GPU, imatges de 224 píxels i 120 passos.
 - **CLIP** (`openai/clip-vit-base-patch32`, amb `transformers`) a la missió extra del NB 6.5: classifica
   zero-shot amb les etiquetes que escriu l'alumnat. Només com a model ja entrenat i sense preguntes sobre persones.
@@ -144,7 +149,7 @@ Tres excepcions a les convencions, només per a aquesta unitat:
   de les fotos que ja es donen. Les dades del projecte no es pugen a cap repositori.
 - **GPU.** La GPU s'explica al NB 6.1 §2 amb «scikit-learn contra PyTorch» (`race`, codi donat, no és cap missió): 1 epoch de
   l'MLP del NB 1.2 amb scikit-learn i amb PyTorch i de la CNN, a la CPU i a la GPU si n'hi ha. El missatge: la GPU
-  surt a compte amb xarxes que fan molts càlculs; amb un MLP petit, les dues biblioteques empaten. El fine-tuning és la missió 6 del NB 6.4 (sense GPU, imatges de 112 píxels i 3 epochs) i un pas
+  surt a compte amb xarxes que fan molts càlculs; amb un MLP petit, les dues biblioteques empaten. El fine-tuning és la missió 4 del NB 6.4 (sense GPU, imatges de 112 píxels i 3 epochs) i un pas
   opcional del projecte (NB 6.6, pas 4 bis). La competició del NB 6.2 té una lliga CPU (10.000 imatges,
   150.000 pesos, 5 epochs) i una lliga GPU (40.000 imatges, 1.000.000 de pesos, 10 epochs).
 - **GPU d'un Mac (MPS).** `DEVICE` tria CUDA, després MPS (Mac amb xip M1 o posterior) i, si no, CPU; les
