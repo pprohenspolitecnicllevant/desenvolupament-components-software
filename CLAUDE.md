@@ -26,11 +26,16 @@ fiscals), amb **empreses inventades** i dades reals d'un altre lloc o simulades,
 l'origen. Cada cas acaba en el valor per a l'empresa, explicat sense paraules tècniques.
 
 Les xarxes encaixen menys amb dades en taula, on mana el 5134 (random forest i gradient
-boosting). Per a imatge, so i text es poden mantenir els exemples lúdics, però quan hi ha
-una aplicació real a la zona té prioritat. Algunes idees:
+boosting).
 
-- **Imatge (CNN):** detectar esquerdes o defectes en fotos d'obra; comprovar el casc i
-  l'armilla en fotos de seguretat; classificar fotos d'habitacions o d'incidències d'un hotel.
+**A la UT6 (imatge) es mantenen els exemples lúdics** (CIFAR-10, pedra-paper-tisora, EuroSAT,
+African Wildlife, transferència d'estil, CLIP i un projecte amb objectes lliures). Ho va decidir
+el docent el 2026-12-15: canviar les imatges per fotos d'empresa no canvia el que s'aprèn, els
+exemples actuals són més divertits i, un cop assolits els coneixements, s'extrapolen a qualsevol
+àmbit. No cal tornar-ho a proposar.
+
+El criteri d'empresa pesa més al text i a les sèries. Algunes idees:
+
 - **Text:** classificar les ressenyes d'un hotel per tema i to; classificar correus o
   incidències de clients d'un operador; classificar factures i documents d'una gestoria.
 - **Sèries i senyals:** detectar anomalies en les mesures de les antenes d'un operador o en
