@@ -16,6 +16,26 @@ aquí se segueixen les mateixes convencions amb les excepcions de sota.
   clàssics; el 5149 tracta les xarxes com una **família diferent** i ho fa explícit.
 - El fil conductor: *als algorismes clàssics les característiques les prepara la
   persona; a les xarxes, les capes ocultes les aprenen*.
+## Casos d'empresa (des del desembre de 2026)
+
+L'alumnat farà les pràctiques (FEMPO) en empreses de la zona i hi ha de demostrar que el
+que aprèn és útil. Com al 5134 (vegeu «Casos d'empresa» a la seva `docs/CONVENCIONS.md`),
+els exercicis s'orienten a encàrrecs realistes dels sectors de la comarca (turisme i
+hostaleria, TI i telecomunicacions, construcció, serveis administratius, econòmics i
+fiscals), amb **empreses inventades** i dades reals d'un altre lloc o simulades, dient-ne
+l'origen. Cada cas acaba en el valor per a l'empresa, explicat sense paraules tècniques.
+
+Les xarxes encaixen menys amb dades en taula, on mana el 5134 (random forest i gradient
+boosting). Per a imatge, so i text es poden mantenir els exemples lúdics, però quan hi ha
+una aplicació real a la zona té prioritat. Algunes idees:
+
+- **Imatge (CNN):** detectar esquerdes o defectes en fotos d'obra; comprovar el casc i
+  l'armilla en fotos de seguretat; classificar fotos d'habitacions o d'incidències d'un hotel.
+- **Text:** classificar les ressenyes d'un hotel per tema i to; classificar correus o
+  incidències de clients d'un operador; classificar factures i documents d'una gestoria.
+- **Sèries i senyals:** detectar anomalies en les mesures de les antenes d'un operador o en
+  el consum d'un edifici (autocodificadors); manteniment predictiu.
+
 ## Enfocament: xarxes d'alt nivell, amb biblioteques
 
 L'alumnat no té la base matemàtica per programar les xarxes per dins. Per això:
